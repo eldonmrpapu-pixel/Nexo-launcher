@@ -1,0 +1,7 @@
+CÓMO CREAR EL APK (gratis, sin instalar nada)
+1. Crea una cuenta en github.com y un repositorio nuevo.
+2. Sube TODO el contenido de esta carpeta, incluida la carpeta .github
+   (está oculta: activa "ver archivos ocultos").
+3. Entra en la pestaña Actions > Crear APK. Si no arranca solo, pulsa Run workflow.
+4. Espera (la primera vez tarda bastante) y descarga "Nexo-apk" al final de la página.
+5. Pasa el .apk al teléfono y ábrelo (permite instalar apps desconocidas).
